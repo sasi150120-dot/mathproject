@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Area of Surface</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style type="text/css">
+        body { background-color: #00ffff; }
+        .edge { width: 100%; padding-top: 150px; text-align: center; }
+        .box {
+            display: inline-block;
+            border: thick dashed #ffffff;
+            width: 500px;
+            min-height: 300px;
+            font-size: 20px;
+            background-color: rgb(23, 53, 222);
+        }
+        .group1 {
+            color: rgb(19, 10, 10);
+            text-align: center;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        h1 { color: rgb(237, 186, 11); padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="edge">
+        <div class="box">
+            <h1>Surface area of a Right Cylinder</h1>
+            <form method="POST">
+                {% csrf_token %}
+                <div class="group1">
+                    Radius: <input type="text" name="radius" value="{{r}}"><br><br>
+                </div>
+                <div class="group1">
+                    Height: <input type="text" name="height" value="{{h}}"><br><br>
+                </div>
+                <div class="group1">
+                    <input type="submit" value="Calculate"><br><br>
+                </div>
+                <div class="group1">
+                    Area: <input type="text" name="area" value="{{area}}"><br><br>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
